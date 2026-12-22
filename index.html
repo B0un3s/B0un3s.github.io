@@ -76,6 +76,29 @@
       </div>
     </section>
 
+    <!-- VÁNOČNÍ OTEVÍRACÍ DOBA -->
+    <section id="vanocni-oteviraci-doba" class="section" aria-labelledby="vanocni-title">
+      <div class="container">
+        <article class="card" style="max-width:640px;margin:auto;border:1px solid #d5aa5b">
+          <h2 id="vanocni-title" class="h2 ta-center">Vánoční otevírací doba</h2>
+          <p class="ta-center muted">Solárium &amp; kadeřnictví</p>
+          <ul class="list mt-2">
+            <li><span>23. 12. 2026</span><strong>8:00–15:00</strong></li>
+            <li><span>24.–27. 12. 2026</span><strong>Zavřeno</strong></li>
+            <li><span>28.–30. 12. 2026</span><strong>8:00–18:00</strong></li>
+            <li><span>31. 12. 2026 – 1. 1. 2027</span><strong>Zavřeno</strong></li>
+            <li><span>2. 1. 2027</span><strong>8:00–12:00</strong></li>
+          </ul>
+          <p class="ta-center mt-3">Přejeme vám krásné Vánoce a šťastný nový rok!</p>
+        </article>
+      </div>
+    </section>
+    <script>
+      if (Date.now() >= Date.parse('2027-01-03T00:00:00+01:00')) {
+        document.getElementById('vanocni-oteviraci-doba').remove();
+      }
+    </script>
+
     <!-- O NÁS -->
     <section id="onas" class="section">
       <div class="container">
