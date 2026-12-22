@@ -77,19 +77,38 @@
     </section>
 
     <!-- VÁNOČNÍ OTEVÍRACÍ DOBA -->
+    <style>
+      #vanocni-oteviraci-doba{padding-block:24px 48px}
+      .holiday-card{position:relative;isolation:isolate;overflow:hidden;max-width:760px;margin:auto;padding:clamp(22px,5vw,48px);border:1px solid #b99553;border-radius:26px;color:#fff8e9;background:radial-gradient(ellipse at top left,#344b3b 0,transparent 55%),radial-gradient(ellipse at bottom right,#59382a 0,transparent 55%),#14251f;box-shadow:0 20px 55px #0003;text-align:center}
+      .holiday-card:before{content:"";position:absolute;inset:9px;border:1px solid #d5b87944;border-radius:19px;pointer-events:none;z-index:-1}
+      .holiday-ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:#e8c989;font-size:26px}
+      .holiday-ornament:before,.holiday-ornament:after{content:"";width:64px;height:1px;background:linear-gradient(90deg,transparent,#e8c989,transparent)}
+      .holiday-kicker{color:#e8c989;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin:14px 0 8px}
+      .holiday-card h2{color:#fff8e9;font-family:Georgia,serif;font-weight:400;font-size:clamp(1.8rem,5vw,3rem);line-height:1.15;margin:0 0 12px}
+      .holiday-subtitle{color:#dfd7c5;margin:0 0 24px;font-size:.9rem}
+      .holiday-hours{display:grid;gap:8px;margin:0;padding:0;list-style:none;text-align:left}
+      .holiday-hours li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border:1px solid #e8c98930;border-radius:12px;background:#ffffff09;color:#fff8e9;font-size:clamp(.85rem,2.5vw,1rem)}
+      .holiday-hours strong{white-space:nowrap;color:#f4d99e;font-variant-numeric:tabular-nums}
+      .holiday-hours .holiday-closed{background:#a54c4824;border-color:#e5a19b35}
+      .holiday-hours .holiday-closed strong{color:#ffc1ba}
+      .holiday-wish{margin:26px 0 0;color:#e8c989;font-family:Georgia,serif;font-style:italic;font-size:clamp(1rem,3vw,1.3rem);line-height:1.5}
+      @media(max-width:480px){.holiday-hours li{padding:12px 10px;gap:8px}.holiday-card{border-radius:20px}}
+    </style>
     <section id="vanocni-oteviraci-doba" class="section" aria-labelledby="vanocni-title">
       <div class="container">
-        <article class="card" style="max-width:640px;margin:auto;border:1px solid #d5aa5b">
-          <h2 id="vanocni-title" class="h2 ta-center">Vánoční otevírací doba</h2>
-          <p class="ta-center muted">Solárium &amp; kadeřnictví</p>
-          <ul class="list mt-2">
-            <li><span>23. 12. 2026</span><strong>8:00–15:00</strong></li>
-            <li><span>24.–27. 12. 2026</span><strong>Zavřeno</strong></li>
-            <li><span>28.–30. 12. 2026</span><strong>8:00–18:00</strong></li>
-            <li><span>31. 12. 2026 – 1. 1. 2027</span><strong>Zavřeno</strong></li>
+        <article class="holiday-card">
+          <div class="holiday-ornament" aria-hidden="true">❄ ✧ ❄</div>
+          <p class="holiday-kicker">Svátky 2026 / 2027</p>
+          <h2 id="vanocni-title">Vánoční otevírací doba</h2>
+          <p class="holiday-subtitle">Solárium &amp; kadeřnictví</p>
+          <ul class="holiday-hours">
+            <li><span>23. 12.</span><strong>8:00–15:00</strong></li>
+            <li class="holiday-closed"><span>24.–27. 12.</span><strong>Zavřeno</strong></li>
+            <li><span>28.–30. 12.</span><strong>8:00–18:00</strong></li>
+            <li class="holiday-closed"><span>31. 12. – 1. 1.</span><strong>Zavřeno</strong></li>
             <li><span>2. 1. 2027</span><strong>8:00–12:00</strong></li>
           </ul>
-          <p class="ta-center mt-3">Přejeme vám krásné Vánoce a šťastný nový rok!</p>
+          <p class="holiday-wish">Přejeme vám krásné Vánoce<br>a šťastný nový rok!</p>
         </article>
       </div>
     </section>
